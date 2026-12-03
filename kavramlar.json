@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnternet sitelerinin alan adlarını IP adreslerine dönüştüren sistemdir.",
+    "ornek": "bozok.edu.tr adresinin IP adresine çevrilmesi."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Web sitelerinde istemcinin istek göndermesini ve sunucunun cevap vermesini sağlayan iletişim kurallarıdır.",
+    "ornek": "Tarayıcının sunucudan bir web sayfasını istemesi."
+  },
+  {
+    "id": 3,
+    "terim": "Durum kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Yapılan isteğin başarılı olup olmadığını veya bir hata oluşup oluşmadığını anlamamızı sağlar.",
+    "ornek": "Bir web sayfası bulunamadığında 404 durum kodunun dönmesi."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Projede yapılan değişiklikleri kayıt altında tutan bir sürüm kontrol sistemidir.",
+    "ornek": "Hatalı bir değişiklik yaptıktan sonra projenin eski sürümüne dönmek."
+  },
+  {
+    "id": 5,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Yazılım projelerimizi paylaşmamızı ve başka kişilerle birlikte geliştirmemizi sağlayan bir platformdur.",
+    "ornek": "Hazırladığımız web programlama ödevini GitHub üzerinden paylaşmak."
+  },
+  {
+    "id": 6,
+    "terim": "HTML",
+    "ingilizce": "Hypertext Markup Language",
+    "hafta": 5,
+    "tanim": "Web sitelerinin temel yapısını oluşturan bir işaretleme dilidir.",
+    "ornek": "Bir web sayfasına h1 etiketi ile başlık eklemek."
+  },
+  {
+    "id": 7,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "HTML ile oluşturulan sayfanın nasıl görüneceğini belirleyen bir stil dilidir.",
+    "ornek": "Bir başlığın rengini kırmızı yapmak."
+  },
+  {
+    "id": 8,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "HTML etiketlerinin taşıdıkları anlama ve kullanım amacına göre seçilmesidir.",
+    "ornek": "Web sitesinin menü bölümünde nav etiketi kullanmak."
+  },
+  {
+    "id": 9,
+    "terim": "Değişken",
+    "ingilizce": "Variable",
+    "hafta": 6,
+    "tanim": "Program içerisinde kullanacağımız verileri saklamak için kullanılan isimlendirilmiş bir yapıdır.",
+    "ornek": "let yas = 20; yazarak yaş bilgisini saklamak."
+  },
+  {
+    "id": 10,
+    "terim": "Fonksiyon",
+    "ingilizce": "Function",
+    "hafta": 6,
+    "tanim": "Aynı kodları tekrar tekrar yazmadan bir işlemi birden fazla kez yapmamızı sağlar.",
+    "ornek": "İki sayıyı toplamak için bir fonksiyon oluşturmak."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri düzenli bir şekilde saklamak ve aktarmak için kullanılan metin tabanlı bir veri biçimidir.",
+    "ornek": "Bir öğrencinin adını ve numarasını JSON dosyasında saklamak."
+  },
+  {
+    "id": 12,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "Bir uygulamanın başka bir sistemden veri almasını veya o sisteme veri göndermesini sağlayabilir.",
+    "ornek": "Bir uygulamanın hava durumu bilgilerini başka bir sistemden alması."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sunucuya HTTP isteği göndermek ve veri almak için kullanılan bir araçtır.",
+    "ornek": "fetch('kavramlar.json') ile JSON dosyasındaki verileri almak."
+  },
+  {
+    "id": 14,
+    "terim": "React",
+    "ingilizce": "React",
+    "hafta": 9,
+    "tanim": "Web sitelerinin kullanıcı arayüzlerini geliştirmek için kullanılan bir JavaScript kütüphanesidir.",
+    "ornek": "Bir alışveriş sitesinde tekrar kullanılabilen ürün kartları oluşturmak."
+  },
+  {
+    "id": 15,
+    "terim": "Vue",
+    "ingilizce": "Vue.js",
+    "hafta": 9,
+    "tanim": "Etkileşimli web arayüzleri oluşturmak için kullanılan bir JavaScript framework'üdür.",
+    "ornek": "Bir düğmeye her basıldığında ekrandaki sayaç değerinin artması."
+  }
+]
