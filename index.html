@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMH231 Kavram Sözlüğü - Fatmanur Bazoğlu</title>
+    <link rel="stylesheet" href="stil.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+   
+
+    <header>
+        <h1>BMH231 Kavram Sözlüğü</h1>
+        <p>Web Programlama dersinde öğrendiğimiz temel kavramlar.</p>
+        <p>Fatmanur Bazoğlu</p>
+        <p>Yozgat Bozok Üniversitesi - Bilgisayar Mühendisliği</p>
+    </header>
+
+    
+
+    <div class="arac-cubugu">
+        <label for="arama">Kavram ara:</label>
+        <input type="search" id="arama" placeholder="Kavram yazınız...">
+
+        <div class="haftalar">
+            <button type="button">Tümü</button>
+            <button type="button">Hafta 3</button>
+            <button type="button">Hafta 4</button>
+            <button type="button">Hafta 5</button>
+            <button type="button">Hafta 6</button>
+            <button type="button">Hafta 7</button>
+            <button type="button">Hafta 8</button>
+            <button type="button">Hafta 9</button>
+            <button type="button">Hafta 10</button>
+            <button type="button">Hafta 11</button>
+        </div>
+    </div>
+
+    
+    <main class="kartar">
+
+        <article class="kart">
+            <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+            <p class="etiket">Hafta 3</p>
+            <p>Alan adlarını ilgili IP adresleriyle eşleştiren bir sistemdir. Bu sayede bir siteye ulaşmak için sunucunun IP adresini ezberlememiz gerekmez.</p>
+            <p class="ornek"><strong>Örnek:</strong> Google’a girmek için IP adresi yerine google.com yazabilmemiz.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Git <span class="ingilizce">Git</span></h2>
+            <p class="etiket">Hafta 4</p>
+            <p>Dosyalardaki değişiklikleri ve proje geçmişini takip eden dağıtık bir sürüm kontrol sistemidir. İnternet olmadan da değişiklikleri commit olarak kaydetmeye ve eski sürümleri incelemeye olanak sağlar.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir projede yanlışlıkla bozduğumuz kodun önceki kayıtlı haline ulaşabilmemiz.</p>
+        </article>
+
+        <article class="kart">
+            <h2>HTML <span class="ingilizce">Hypertext Markup Language</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>Web sayfasının içeriğini ve yapısını tanımlayan işaretleme dilidir. Başlıklar, paragraflar, bağlantılar ve diğer sayfa öğeleri HTML etiketleriyle oluşturulur.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir haber sitesinde haber başlığının, paragrafların ve görsellerin oluşturulması.</p>
+        </article>
+
+        <article class="kart">
+            <h2>CSS <span class="ingilizce">Cascading Style Sheets</span></h2>
+            <p class="etiket">Hafta 5</p>
+            <p>HTML öğelerinin görünümünü ve sayfadaki yerleşimini düzenleyen stil dilidir. Yazı tipi, renk, boşluk ve ekran genişliğine göre görünüm gibi özellikleri belirler.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir internet sitesinin arka plan renginin değiştirilmesi.</p>
+        </article>
+
+        <article class="kart">
+            <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
+            <p class="etiket">Hafta 6</p>
+            <p>Tarayıcının HTML belgesini birbirine bağlı nesnelerden oluşan bir ağaç yapısı olarak temsil etmesidir. JavaScript ile bu yapıdaki öğeler seçilebilir, değiştirilebilir veya yeni öğeler eklenebilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir düğmeye basıldığında sayfadaki başlığın JavaScript ile değiştirilmesi.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Fetch <span class="ingilizce">Fetch API</span></h2>
+            <p class="etiket">Hafta 7</p>
+            <p>JavaScript ile bir sunucuya istek göndermeyi ve gelen verileri kullanmayı sağlayan bir araçtır. Sayfanın tamamını yenilemeden yeni bilgiler almamıza olanak sağlar.</p>
+            <p class="ornek"><strong>Örnek:</strong> fetch('./kavramlar.json') ile sözlüğümüzdeki 25 kavramın bilgilerini alıp ekranda gösterebiliriz.</p>
+        </article>
+
+        <article class="kart">
+            <h2>React <span class="ingilizce">React</span></h2>
+            <p class="etiket">Hafta 9</p>
+            <p>Kullanıcı arayüzlerini tekrar kullanılabilen bileşenlerle oluşturmayı sağlayan bir JavaScript kütüphanesidir. Bileşenin durumu değiştiğinde ekrandaki ilgili içerik de güncellenebilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir alışveriş sitesinde bütün ürünler için aynı kart bileşeninin kullanılması.</p>
+        </article>
+
+        <article class="kart">
+            <h2>CSR <span class="ingilizce">Client-Side Rendering</span></h2>
+            <p class="etiket">Hafta 10</p>
+            <p>Web sayfasının içeriğinin kullanıcının tarayıcısında JavaScript ile oluşturulmasıdır. İlk açılışta betiklerin yüklenmesi gerekebilir ancak sonraki etkileşimler akıcı olabilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir yönetim panelindeki içeriğin tarayıcıda JavaScript ile oluşturulması.</p>
+        </article>
+
+        <article class="kart">
+            <h2>Node.js <span class="ingilizce">Node.js</span></h2>
+            <p class="etiket">Hafta 11</p>
+            <p>JavaScript kodunun tarayıcı dışında çalışmasını sağlayan bir çalışma ortamıdır. HTTP sunucuları, API’ler ve komut satırı uygulamaları geliştirmek için kullanılabilir.</p>
+            <p class="ornek"><strong>Örnek:</strong> Bir yemek siparişi sitesinin sunucusunda JavaScript ile siparişlerin işlenmesi.</p>
+        </article>
+
+    </main>
+
+   
+
+    <footer>
+        <p class="footer-ad">Fatmanur Bazoğlu</p>
+        <p>16008124032 | Bilgisayar Mühendisliği</p>
+        <p>BMH231 – Web Programlama</p>
+        <p class="footer-yil">© 2026</p>
+    </footer>
+
+</body>
+
+</html>
