@@ -1,122 +1,211 @@
+
 [
-  {
-    "id": 1,
-    "terim": "DNS",
-    "ingilizce": "Domain Name System",
-    "hafta": 3,
-    "tanim": "İnternet sitelerinin alan adlarını IP adreslerine dönüştüren sistemdir.",
-    "ornek": "bozok.edu.tr adresinin IP adresine çevrilmesi."
-  },
-  {
-    "id": 2,
-    "terim": "HTTP",
-    "ingilizce": "Hypertext Transfer Protocol",
-    "hafta": 3,
-    "tanim": "Web sitelerinde istemcinin istek göndermesini ve sunucunun cevap vermesini sağlayan iletişim kurallarıdır.",
-    "ornek": "Tarayıcının sunucudan bir web sayfasını istemesi."
-  },
-  {
-    "id": 3,
-    "terim": "Durum kodu",
-    "ingilizce": "Status Code",
-    "hafta": 3,
-    "tanim": "Yapılan isteğin başarılı olup olmadığını veya bir hata oluşup oluşmadığını anlamamızı sağlar.",
-    "ornek": "Bir web sayfası bulunamadığında 404 durum kodunun dönmesi."
-  },
-  {
-    "id": 4,
-    "terim": "Git",
-    "ingilizce": "Git",
-    "hafta": 4,
-    "tanim": "Projede yapılan değişiklikleri kayıt altında tutan bir sürüm kontrol sistemidir.",
-    "ornek": "Hatalı bir değişiklik yaptıktan sonra projenin eski sürümüne dönmek."
-  },
-  {
-    "id": 5,
-    "terim": "GitHub",
-    "ingilizce": "GitHub",
-    "hafta": 4,
-    "tanim": "Yazılım projelerimizi paylaşmamızı ve başka kişilerle birlikte geliştirmemizi sağlayan bir platformdur.",
-    "ornek": "Hazırladığımız web programlama ödevini GitHub üzerinden paylaşmak."
-  },
-  {
-    "id": 6,
-    "terim": "HTML",
-    "ingilizce": "Hypertext Markup Language",
-    "hafta": 5,
-    "tanim": "Web sitelerinin temel yapısını oluşturan bir işaretleme dilidir.",
-    "ornek": "Bir web sayfasına h1 etiketi ile başlık eklemek."
-  },
-  {
-    "id": 7,
-    "terim": "CSS",
-    "ingilizce": "Cascading Style Sheets",
-    "hafta": 5,
-    "tanim": "HTML ile oluşturulan sayfanın nasıl görüneceğini belirleyen bir stil dilidir.",
-    "ornek": "Bir başlığın rengini kırmızı yapmak."
-  },
-  {
-    "id": 8,
-    "terim": "Semantik HTML",
-    "ingilizce": "Semantic HTML",
-    "hafta": 5,
-    "tanim": "HTML etiketlerinin taşıdıkları anlama ve kullanım amacına göre seçilmesidir.",
-    "ornek": "Web sitesinin menü bölümünde nav etiketi kullanmak."
-  },
-  {
-    "id": 9,
-    "terim": "Değişken",
-    "ingilizce": "Variable",
-    "hafta": 6,
-    "tanim": "Program içerisinde kullanacağımız verileri saklamak için kullanılan isimlendirilmiş bir yapıdır.",
-    "ornek": "let yas = 20; yazarak yaş bilgisini saklamak."
-  },
-  {
-    "id": 10,
-    "terim": "Fonksiyon",
-    "ingilizce": "Function",
-    "hafta": 6,
-    "tanim": "Aynı kodları tekrar tekrar yazmadan bir işlemi birden fazla kez yapmamızı sağlar.",
-    "ornek": "İki sayıyı toplamak için bir fonksiyon oluşturmak."
-  },
-  {
-    "id": 11,
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
-    "hafta": 7,
-    "tanim": "Verileri düzenli bir şekilde saklamak ve aktarmak için kullanılan metin tabanlı bir veri biçimidir.",
-    "ornek": "Bir öğrencinin adını ve numarasını JSON dosyasında saklamak."
-  },
-  {
-    "id": 12,
-    "terim": "API",
-    "ingilizce": "Application Programming Interface",
-    "hafta": 7,
-    "tanim": "Bir uygulamanın başka bir sistemden veri almasını veya o sisteme veri göndermesini sağlayabilir.",
-    "ornek": "Bir uygulamanın hava durumu bilgilerini başka bir sistemden alması."
-  },
-  {
-    "id": 13,
-    "terim": "Fetch",
-    "ingilizce": "Fetch API",
-    "hafta": 7,
-    "tanim": "JavaScript ile sunucuya HTTP isteği göndermek ve veri almak için kullanılan bir araçtır.",
-    "ornek": "fetch('kavramlar.json') ile JSON dosyasındaki verileri almak."
-  },
-  {
-    "id": 14,
-    "terim": "React",
-    "ingilizce": "React",
-    "hafta": 9,
-    "tanim": "Web sitelerinin kullanıcı arayüzlerini geliştirmek için kullanılan bir JavaScript kütüphanesidir.",
-    "ornek": "Bir alışveriş sitesinde tekrar kullanılabilen ürün kartları oluşturmak."
-  },
-  {
-    "id": 15,
-    "terim": "Vue",
-    "ingilizce": "Vue.js",
-    "hafta": 9,
-    "tanim": "Etkileşimli web arayüzleri oluşturmak için kullanılan bir JavaScript framework'üdür.",
-    "ornek": "Bir düğmeye her basıldığında ekrandaki sayaç değerinin artması."
-  }
+    {
+        "id": 1,
+        "terim": "DNS",
+        "ingilizce": "Domain Name System",
+        "hafta": 3,
+        "tanim": "Alan adlarını ilgili IP adresleriyle eşleştiren bir sistemdir. Bu sayede bir siteye ulaşmak için sunucunun IP adresini ezberlememiz gerekmez.",
+        "ornek": "Google’a girmek için IP adresi yerine google.com yazabilmemiz."
+    },
+    {
+        "id": 2,
+        "terim": "HTTP",
+        "ingilizce": "Hypertext Transfer Protocol",
+        "hafta": 3,
+        "tanim": "Tarayıcı ile web sunucusu arasındaki istek ve yanıt iletişimini düzenleyen protokoldür. İstek yöntemleri yapılacak işlemi, durum kodları ise işlemin sonucunu belirtir.",
+        "ornek": "Bir haber sitesini açtığımızda tarayıcının sunucudan haber sayfasını istemesi."
+    },
+    {
+        "id": 3,
+        "terim": "Durum kodu",
+        "ingilizce": "Status Code",
+        "hafta": 3,
+        "tanim": "Sunucunun bir HTTP isteğine verdiği yanıtın sonucunu gösteren üç basamaklı sayıdır. İsteğin başarılı olduğunu, yönlendirme yapıldığını veya hata oluştuğunu anlamamızı sağlar.",
+        "ornek": "Silinmiş bir internet sayfasına girmeye çalıştığımızda 404 hatasıyla karşılaşmamız."
+    },
+    {
+        "id": 4,
+        "terim": "Git",
+        "ingilizce": "Git",
+        "hafta": 4,
+        "tanim": "Dosyalardaki değişiklikleri ve proje geçmişini takip eden dağıtık bir sürüm kontrol sistemidir. İnternet olmadan da değişiklikleri commit olarak kaydetmeye ve eski sürümleri incelemeye olanak sağlar.",
+        "ornek": "Bir projede yanlışlıkla bozduğumuz kodun önceki kayıtlı haline ulaşabilmemiz."
+    },
+    {
+        "id": 5,
+        "terim": "GitHub",
+        "ingilizce": "GitHub",
+        "hafta": 4,
+        "tanim": "Git ile yönetilen projelerin uzak depolarda saklanmasını ve paylaşılmasını sağlayan bir platformdur. Birden fazla kişinin aynı proje üzerinde çalışmasına ve değişiklikleri incelemesine yardımcı olur.",
+        "ornek": "Hazırladığımız bir projeyi GitHub üzerinden arkadaşlarımızla paylaşmamız."
+    },
+    {
+        "id": 6,
+        "terim": "HTML",
+        "ingilizce": "Hypertext Markup Language",
+        "hafta": 5,
+        "tanim": "Web sayfasının içeriğini ve yapısını tanımlayan işaretleme dilidir. Başlıklar, paragraflar, bağlantılar ve diğer sayfa öğeleri HTML etiketleriyle oluşturulur.",
+        "ornek": "Bir haber sitesinde haber başlığının, paragrafların ve görsellerin oluşturulması."
+    },
+    {
+        "id": 7,
+        "terim": "CSS",
+        "ingilizce": "Cascading Style Sheets",
+        "hafta": 5,
+        "tanim": "HTML öğelerinin görünümünü ve sayfadaki yerleşimini düzenleyen stil dilidir. Yazı tipi, renk, boşluk ve ekran genişliğine göre görünüm gibi özellikleri belirler.",
+        "ornek": "Bir internet sitesinin arka plan renginin değiştirilmesi."
+    },
+    {
+        "id": 8,
+        "terim": "Semantik HTML",
+        "ingilizce": "Semantic HTML",
+        "hafta": 5,
+        "tanim": "HTML etiketlerinin yalnızca görünüşüne değil, içerikteki görevine göre seçilmesidir. Sayfanın yapısını tarayıcıların, arama motorlarının ve ekran okuyucuların anlamasını kolaylaştırır.",
+        "ornek": "Bir web sayfasının altındaki iletişim bilgilerinin footer etiketi içine yazılması."
+    },
+    {
+        "id": 9,
+        "terim": "Değişken",
+        "ingilizce": "Variable",
+        "hafta": 6,
+        "tanim": "Programda bir değere isim vererek daha sonra o değeri kullanmamızı sağlar. JavaScript’te değişebilen değerler için let, yeniden atanmayacak değerler için const kullanılabilir.",
+        "ornek": "Bir alışveriş sepetindeki ürün sayısının saklanması."
+    },
+    {
+        "id": 10,
+        "terim": "Fonksiyon",
+        "ingilizce": "Function",
+        "hafta": 6,
+        "tanim": "Belirli bir işlemi gerçekleştirmek için bir araya getirilen ve çağrılabilen kod bölümüdür. Parametre alabilir ve işlem sonucunu return ile geri döndürebilir.",
+        "ornek": "Sepetteki ürünlerin toplam fiyatını hesaplayan bir fonksiyon oluşturulması."
+    },
+    {
+        "id": 11,
+        "terim": "JSON",
+        "ingilizce": "JavaScript Object Notation",
+        "hafta": 7,
+        "tanim": "Yapılandırılmış verileri metin biçiminde saklamaya ve farklı sistemler arasında aktarmaya yarayan bir veri formatıdır. Nesneler anahtar ve değerlerden oluşabilir, diziler ise birden fazla değeri bir arada tutabilir.",
+        "ornek": "Bir ürünün adının, fiyatının ve stok miktarının JSON dosyasında saklanması."
+    },
+    {
+        "id": 12,
+        "terim": "API",
+        "ingilizce": "Application Programming Interface",
+        "hafta": 7,
+        "tanim": "Bir yazılımın başka bir yazılımın sunduğu işlev veya verilere belirli kurallar üzerinden ulaşmasını sağlayan arayüzdür. Web API’lerinde bu iletişim genellikle HTTP istekleriyle yapılır.",
+        "ornek": "Bir hava durumu uygulamasının başka bir hizmetten sıcaklık bilgilerini alması."
+    },
+    {
+        "id": 13,
+        "terim": "Fetch",
+        "ingilizce": "Fetch API",
+        "hafta": 7,
+        "tanim": "JavaScript ile bir sunucuya istek göndermeyi ve gelen verileri kullanmayı sağlayan bir araçtır. Sayfanın tamamını yenilemeden yeni bilgiler almamıza olanak sağlar.",
+        "ornek": "fetch('./kavramlar.json') ile sözlüğümüzdeki 26 kavramın bilgilerini alıp ekranda gösterebiliriz."
+    },
+    {
+        "id": 14,
+        "terim": "React",
+        "ingilizce": "React",
+        "hafta": 9,
+        "tanim": "Kullanıcı arayüzlerini tekrar kullanılabilen bileşenlerle oluşturmayı sağlayan bir JavaScript kütüphanesidir. Bileşenin durumu değiştiğinde ekrandaki ilgili içerik de güncellenebilir.",
+        "ornek": "Bir alışveriş sitesinde bütün ürünler için aynı kart bileşeninin kullanılması."
+    },
+    {
+        "id": 15,
+        "terim": "Vue",
+        "ingilizce": "Vue.js",
+        "hafta": 9,
+        "tanim": "Web arayüzleri oluşturmak için kullanılan bileşen tabanlı bir JavaScript framework’üdür. Reaktif veri yapısı sayesinde bir değer değiştiğinde ona bağlı arayüz otomatik güncellenebilir.",
+        "ornek": "Sepete ürün eklendiğinde ekrandaki ürün sayısının otomatik güncellenmesi."
+    },
+    {
+        "id": 16,
+        "terim": "Flexbox",
+        "ingilizce": "Flexible Box Layout",
+        "hafta": 5,
+        "tanim": "HTML öğelerini bir ana eksen boyunca yatay veya dikey olarak düzenleyen CSS yerleşim yöntemidir. Öğelerin hizalanmasını ve kullanılabilir boşluğun paylaşılmasını kolaylaştırır.",
+        "ornek": "Bir internet sitesindeki menü düğmelerinin yan yana sıralanması."
+    },
+    {
+        "id": 17,
+        "terim": "CSS Grid",
+        "ingilizce": "CSS Grid Layout",
+        "hafta": 5,
+        "tanim": "Sayfa öğelerini satırlar ve sütunlardan oluşan iki boyutlu bir düzen içinde yerleştirmeye yarayan CSS yöntemidir. Ekran genişliğine göre esnek sütunlar oluşturmak için kullanılabilir.",
+        "ornek": "Bir fotoğraf galerisindeki görsellerin satırlar ve sütunlar halinde yerleştirilmesi."
+    },
+    {
+        "id": 18,
+        "terim": "DOM",
+        "ingilizce": "Document Object Model",
+        "hafta": 6,
+        "tanim": "Tarayıcının HTML belgesini birbirine bağlı nesnelerden oluşan bir ağaç yapısı olarak temsil etmesidir. JavaScript ile bu yapıdaki öğeler seçilebilir, değiştirilebilir veya yeni öğeler eklenebilir.",
+        "ornek": "Bir düğmeye basıldığında sayfadaki başlığın JavaScript ile değiştirilmesi."
+    },
+    {
+        "id": 19,
+        "terim": "Promise",
+        "ingilizce": "Promise",
+        "hafta": 7,
+        "tanim": "Henüz tamamlanmamış bir asenkron işlemin ilerideki sonucunu temsil eden JavaScript nesnesidir. İşlem beklemede olabilir, başarıyla tamamlanabilir veya bir hatayla sonuçlanabilir.",
+        "ornek": "Hava durumu bilgileri istenirken işlemin sonucunun beklenmesi, veri geldiğinde gösterilmesi veya bağlantı hatası oluşursa uyarı verilmesi."
+    },
+    {
+        "id": 20,
+        "terim": "Angular",
+        "ingilizce": "Angular",
+        "hafta": 9,
+        "tanim": "Bileşenlerle web uygulamaları geliştirmeye yarayan kapsamlı bir framework’tür. TypeScript ile geliştirmeyi, sayfalar arası yönlendirmeyi ve form yönetimini destekler.",
+        "ornek": "Ders listesi, notlar ve öğrenci profili gibi bölümleri olan bir öğrenci panelinin hazırlanması."
+    },
+    {
+        "id": 21,
+        "terim": "CSR",
+        "ingilizce": "Client-Side Rendering",
+        "hafta": 10,
+        "tanim": "Web sayfasının içeriğinin kullanıcının tarayıcısında JavaScript ile oluşturulmasıdır. İlk açılışta betiklerin yüklenmesi gerekebilir ancak sonraki etkileşimler akıcı olabilir.",
+        "ornek": "Bir yönetim panelindeki içeriğin tarayıcıda JavaScript ile oluşturulması."
+    },
+    {
+        "id": 22,
+        "terim": "SSR",
+        "ingilizce": "Server-Side Rendering",
+        "hafta": 10,
+        "tanim": "Sayfanın HTML içeriğinin kullanıcı istekte bulunduğu sırada sunucuda hazırlanmasıdır. Tarayıcıya hazır içerik ulaşır ancak her yeni istekte sunucunun çalışması gerekebilir.",
+        "ornek": "Bir ürün sayfası açıldığında sunucunun güncel fiyatı sayfanın HTML içeriğine ekleyip göndermesi."
+    },
+    {
+        "id": 23,
+        "terim": "SSG",
+        "ingilizce": "Static Site Generation",
+        "hafta": 10,
+        "tanim": "HTML sayfalarının ziyaretçi isteğinden önce, projenin derleme aşamasında oluşturulmasıdır. Sunucu hazır dosyaları gönderir; içerik değiştiğinde sayfaların yeniden üretilmesi gerekir.",
+        "ornek": "Bir blog sitesindeki yazı sayfalarının yayınlanmadan önce hazır HTML dosyaları olarak oluşturulması."
+    },
+    {
+        "id": 24,
+        "terim": "Node.js",
+        "ingilizce": "Node.js",
+        "hafta": 11,
+        "tanim": "JavaScript kodlarının tarayıcı dışında, örneğin sunucu üzerinde çalışmasını sağlayan bir çalışma ortamıdır. Bir framework değildir.",
+        "ornek": "Bir yemek siparişi sitesinde siparişlerin sunucu tarafında JavaScript ile işlenmesi."
+    },
+    {
+        "id": 25,
+        "terim": "Express.js",
+        "ingilizce": "Express.js",
+        "hafta": 11,
+        "tanim": "Node.js üzerinde web sunucuları ve API geliştirmeyi kolaylaştıran bir framework’tür. Gelen isteklerin karşılanmasına ve yanıtlanmasına yardımcı olur.",
+        "ornek": "Bir yemek siparişi uygulamasında /restoranlar adresinden restoran listesinin alınması."
+    },
+    {
+        "id": 26,
+        "terim": "Backend",
+        "ingilizce": "Backend",
+        "hafta": 11,
+        "tanim": "Bir web sitesinin kullanıcı tarafından doğrudan görülmeyen, sunucuda çalışan bölümüdür. Gelen istekleri işler, kullanıcı bilgilerini kontrol eder ve verileri okuyup kaydedebilir.",
+        "ornek": "Bir öğrenci bilgi sisteminde girilen sınav notunun kontrol edilerek veritabanına kaydedilmesi."
+    }
 ]
