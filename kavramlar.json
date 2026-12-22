@@ -1,4 +1,3 @@
-
 [
     {
         "id": 1,
@@ -102,7 +101,7 @@
         "ingilizce": "Fetch API",
         "hafta": 7,
         "tanim": "JavaScript ile bir sunucuya istek göndermeyi ve gelen verileri kullanmayı sağlayan bir araçtır. Sayfanın tamamını yenilemeden yeni bilgiler almamıza olanak sağlar.",
-        "ornek": "fetch('./kavramlar.json') ile sözlüğümüzdeki 26 kavramın bilgilerini alıp ekranda gösterebiliriz."
+        "ornek": "fetch('./kavramlar.json') ile sözlüğümüzdeki 32 kavramın bilgilerini alıp ekranda gösterebiliriz."
     },
     {
         "id": 14,
@@ -207,5 +206,53 @@
         "hafta": 11,
         "tanim": "Bir web sitesinin kullanıcı tarafından doğrudan görülmeyen, sunucuda çalışan bölümüdür. Gelen istekleri işler, kullanıcı bilgilerini kontrol eder ve verileri okuyup kaydedebilir.",
         "ornek": "Bir öğrenci bilgi sisteminde girilen sınav notunun kontrol edilerek veritabanına kaydedilmesi."
+    },
+    {
+        "id": 27,
+        "terim": "Veritabanı",
+        "ingilizce": "Database",
+        "hafta": 12,
+        "tanim": "Bilgilerin düzenli bir şekilde saklandığı veri topluluğudur. Saklanan bilgilere ihtiyaç duyulduğunda ulaşmamızı ve bu bilgileri güncellememizi kolaylaştırır.",
+        "ornek": "Bir öğrenci bilgi sisteminde öğrencilerin adlarının, numaralarının ve sınav notlarının saklanması."
+    },
+    {
+        "id": 28,
+        "terim": "İlişkisel veritabanı",
+        "ingilizce": "Relational Database",
+        "hafta": 12,
+        "tanim": "Verilerin satır ve sütunlardan oluşan tablolarda saklandığı veritabanı türüdür. Tablolar arasında bağlantı kurularak ilişkili bilgilere ulaşılabilir.",
+        "ornek": "Bir okul sisteminde öğrenci tablosu ile sınav notları tablosunun birbirine bağlanması."
+    },
+    {
+        "id": 29,
+        "terim": "Birincil anahtar",
+        "ingilizce": "Primary Key",
+        "hafta": 12,
+        "tanim": "Bir tablodaki her kaydı diğer kayıtlardan ayırmamızı sağlayan benzersiz anahtardır. Aynı değer birden fazla kaydın birincil anahtarı olarak kullanılamaz.",
+        "ornek": "Öğrencilerin isimleri aynı olsa bile farklı öğrenci numaralarıyla birbirinden ayırt edilmesi."
+    },
+    {
+        "id": 30,
+        "terim": "Yabancı anahtar",
+        "ingilizce": "Foreign Key",
+        "hafta": 12,
+        "tanim": "Bir tablodaki kayıtların başka bir tablodaki kayıtlarla ilişkilendirilmesini sağlayan anahtardır. Birbiriyle bağlantılı bilgilerin farklı tablolarda düzenli saklanmasına yardımcı olur.",
+        "ornek": "Not tablosundaki öğrenci numarası kullanılarak sınav notunun hangi öğrenciye ait olduğunun bulunması."
+    },
+    {
+        "id": 31,
+        "terim": "SQL",
+        "ingilizce": "Structured Query Language",
+        "hafta": 12,
+        "tanim": "İlişkisel veritabanlarında bulunan veriler üzerinde işlem yapmak için kullanılan sorgulama dilidir. Verileri okumak, eklemek, güncellemek ve silmek için kullanılabilir.",
+        "ornek": "SELECT sorgusu kullanarak sınav notu 70 ve üzerinde olan öğrencilerin listelenmesi."
+    },
+    {
+        "id": 32,
+        "terim": "NoSQL",
+        "ingilizce": "Not Only SQL",
+        "hafta": 12,
+        "tanim": "Verileri ilişkisel tablolardan farklı biçimlerde saklayabilen veritabanı türlerinin genel adıdır. Farklı özelliklere sahip verilerin daha esnek biçimde saklanmasına olanak sağlayabilir.",
+        "ornek": "Bir alışveriş sitesinde telefonların ekran boyutunun, ayakkabıların ise ayak numarasının MongoDB gibi bir veritabanında saklanması."
     }
 ]
