@@ -174,3 +174,7 @@ footer p {
         width: 100%;
     }
 }
+.haftalar button.secili {
+    background-color: #0E1B48;
+    color: white;
+}

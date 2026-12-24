@@ -1,4 +1,10 @@
 let kavramlar = [];
+let seciliHafta = "tumu";
+let veriYuklendi = false;
+
+const arama = document.getElementById("arama");
+const haftaDugmeleri = document.querySelectorAll(".haftalar button");
+
 
 const kartlar = document.getElementById("kartlar");
 const durum = document.getElementById("durum");
@@ -14,8 +20,8 @@ async function kavramlariYukle() {
         }
 
         kavramlar = await yanit.json();
-
-        kartlariCiz(kavramlar);
+veriYuklendi = true;
+filtrele();
 
     } catch (hata) {
         durum.textContent = "Kavramlar yüklenemedi. Lütfen tekrar deneyiniz.";
@@ -73,5 +79,47 @@ function kartlariCiz(liste) {
         kartlar.appendChild(kart);
     });
 }
+
+function filtrele() {
+    if (!veriYuklendi) {
+        return;
+    }
+
+    const aranan = arama.value.trim().toLocaleLowerCase("tr");
+
+    const sonuclar = kavramlar.filter(function (kavram) {
+        const terim = kavram.terim.toLocaleLowerCase("tr");
+        const tanim = kavram.tanim.toLocaleLowerCase("tr");
+
+        const aramaUyuyor =
+            terim.includes(aranan) || tanim.includes(aranan);
+
+        const haftaUyuyor =
+            seciliHafta === "tumu" ||
+            kavram.hafta === Number(seciliHafta);
+
+        return aramaUyuyor && haftaUyuyor;
+    });
+
+    kartlariCiz(sonuclar);
+}
+
+arama.addEventListener("input", filtrele);
+
+haftaDugmeleri.forEach(function (dugme) {
+    dugme.addEventListener("click", function () {
+        seciliHafta = dugme.dataset.hafta;
+
+        haftaDugmeleri.forEach(function (d) {
+            d.classList.remove("secili");
+            d.setAttribute("aria-pressed", "false");
+        });
+
+        dugme.classList.add("secili");
+        dugme.setAttribute("aria-pressed", "true");
+
+        filtrele();
+    });
+});
 
 kavramlariYukle();
