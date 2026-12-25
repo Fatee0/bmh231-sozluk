@@ -122,4 +122,18 @@ haftaDugmeleri.forEach(function (dugme) {
     });
 });
 
+const temaDugmesi = document.getElementById("tema");
+
+temaDugmesi.addEventListener("click", function () {
+    const koyuMod = document.body.classList.toggle("koyu-mod");
+
+    if (koyuMod) {
+        temaDugmesi.textContent = "Açık Mod";
+    } else {
+        temaDugmesi.textContent = "Koyu Mod";
+    }
+
+    temaDugmesi.setAttribute("aria-pressed", koyuMod);
+});
+
 kavramlariYukle();

@@ -178,3 +178,80 @@ footer p {
     background-color: #0E1B48;
     color: white;
 }
+/* Tema düğmesi */
+
+#tema {
+    margin-top: 16px;
+}
+
+/* Koyu mod */
+
+body.koyu-mod {
+    background-color: #151E2C;
+    color: #E5EAF0;
+}
+
+.koyu-mod header {
+    background-color: #202E55;
+    color: #E2CAD8;
+    border-color: #405775;
+}
+
+.koyu-mod .kart {
+    background-color: #263B33;
+    border-color: #486354;
+}
+
+.koyu-mod .kart h2 {
+    background-color: #674B60;
+    color: #FFE8F5;
+}
+
+.koyu-mod .ingilizce {
+    background-color: #263B33;
+    color: #C3D4E6;
+}
+
+.koyu-mod .etiket,
+.koyu-mod button {
+    background-color: #405775;
+    color: #E5EAF0;
+    border-color: #526D8D;
+}
+
+.koyu-mod button:hover,
+.koyu-mod .haftalar button.secili {
+    background-color: #A9C4ED;
+    color: #14233A;
+}
+
+.koyu-mod input[type="search"] {
+    background-color: #263344;
+    color: #E5EAF0;
+    border-color: #526D8D;
+}
+
+.koyu-mod input::placeholder {
+    color: #B4C2D4;
+}
+
+.koyu-mod .ornek {
+    border-top-color: #486354;
+}
+
+.koyu-mod .ornek strong {
+    color: #E2B5D0;
+}
+
+.koyu-mod footer {
+    color: #C3D4E6;
+    border-top-color: #526D8D;
+}
+
+.koyu-mod .footer-ad {
+    color: #E5EAF0;
+}
+
+.koyu-mod .footer-yil {
+    color: #B4C2D4;
+}
